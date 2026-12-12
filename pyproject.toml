@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-art-venture-offline"
+description = "Offline-ready, memory-guarded repackaging of comfyui-art-venture with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.1.8"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-art-venture-offline"
+Upstream = "https://github.com/sipherxyz/comfyui-art-venture"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "comfyui-art-venture (Offline)"
+Icon = ""
