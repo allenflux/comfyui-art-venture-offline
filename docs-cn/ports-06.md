@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `DeepDanbooruCaption`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Deep Danbooru Caption"]
-    A["image · IMAGE<br/>threshold · FLOAT<br/>sort_alpha · BOOLEAN<br/>use_spaces · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    B["device_mode · COMBO<br/>prefix · STRING<br/>suffix · STRING<br/>enabled · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["caption · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Deep Danbooru Caption · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,17 +43,7 @@ flowchart LR
 
 工作流标识 `DependenciesEdit`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Dependencies Edit"]
-    A["dependencies · DEPENDENCIES"] -->|必填| N
-    B["ckpt_name · COMBO<br/>vae_name · COMBO<br/>clip · CLIP<br/>clip_skip · INT<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["DEPENDENCIES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dependencies Edit · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +64,7 @@ flowchart LR
 
 工作流标识 `GetBoolFromJson`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Get Bool From JSON"]
-    A["json · JSON<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Bool From JSON · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -108,15 +80,7 @@ flowchart LR
 
 工作流标识 `GetFloatFromJson`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Get Float From JSON"]
-    A["json · JSON<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Float From JSON · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +96,7 @@ flowchart LR
 
 工作流标识 `GetIntFromJson`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Get Int From JSON"]
-    A["json · JSON<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Int From JSON · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +112,7 @@ flowchart LR
 
 工作流标识 `GetObjectFromJson`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Get Object From JSON"]
-    A["json · JSON<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Object From JSON · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +128,7 @@ flowchart LR
 
 工作流标识 `GetTextFromJson`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Get Text From JSON"]
-    A["json · JSON<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Text From JSON · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +144,7 @@ flowchart LR
 
 工作流标识 `ImageAlphaComposite`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Image Alpha Composite"]
-    A["image_1 · IMAGE<br/>image_2 · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Alpha Composite · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +158,7 @@ flowchart LR
 
 工作流标识 `ImageApplyChannel`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Image Apply Channel"]
-    A["images · IMAGE<br/>channel_data · MASK<br/>channel · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Apply Channel · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -249,15 +173,7 @@ flowchart LR
 
 工作流标识 `ImageExtractChannel`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Image Extract Channel"]
-    A["images · IMAGE<br/>channel · COMBO"] -->|必填| N
-    N -->|输出| Z["channel_data · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Extract Channel · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

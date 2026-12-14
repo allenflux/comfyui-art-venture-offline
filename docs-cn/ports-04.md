@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `AV_VAELoader`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["VAE Loader"]
-    A["vae_name · COMBO"] -->|必填| N
-    B["vae_override · STRING"] -->|可选| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAE Loader · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +35,7 @@ flowchart LR
 
 工作流标识 `AV_CheckpointMerge`　·　菜单 `ArtVenture/Model Merging`
 
-```mermaid
-flowchart LR
-    N["Deprecated  Checkpoint Merge"]
-    A["model1 · MODEL<br/>model2 · MODEL<br/>model1_weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![(Deprecated) Checkpoint Merge · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,17 +50,7 @@ flowchart LR
 
 工作流标识 `AV_CheckpointSave`　·　菜单 `ArtVenture/Model Merging`
 
-```mermaid
-flowchart LR
-    N["Checkpoint Save"]
-    A["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>filename_prefix · STRING"] -->|必填| N
-    B["dtype · COMBO"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Checkpoint Save · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,17 +68,7 @@ flowchart LR
 
 工作流标识 `AV_CheckpointModelsToParametersPipe`　·　菜单 `ArtVenture/Parameters`
 
-```mermaid
-flowchart LR
-    N["Checkpoint Models to Pipe"]
-    A["ckpt_name · COMBO"] -->|必填| N
-    B["pipe · PIPE<br/>secondary_ckpt_name · COMBO<br/>vae_name · COMBO<br/>upscaler_name · COMBO<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Checkpoint Models to Pipe · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +89,7 @@ flowchart LR
 
 工作流标识 `AV_ParametersPipeToCheckpointModels`　·　菜单 `ArtVenture/Parameters`
 
-```mermaid
-flowchart LR
-    N["Pipe to Checkpoint Models"]
-    A["pipe · PIPE"] -->|必填| N
-    N -->|输出| Z["pipe · PIPE<br/>ckpt_name · CHECKPOINT_NAME<br/>secondary_ckpt_name · CHECKPOINT_NAME<br/>vae_name · VAE_NAME<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pipe to Checkpoint Models · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +110,7 @@ flowchart LR
 
 工作流标识 `AV_ParametersPipeToPrompts`　·　菜单 `ArtVenture/Parameters`
 
-```mermaid
-flowchart LR
-    N["Pipe to Prompts"]
-    A["pipe · PIPE"] -->|必填| N
-    N -->|输出| Z["pipe · PIPE<br/>positive · STRING<br/>negative · STRING<br/>image · IMAGE<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pipe to Prompts · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,17 +127,7 @@ flowchart LR
 
 工作流标识 `AV_PromptsToParametersPipe`　·　菜单 `ArtVenture/Parameters`
 
-```mermaid
-flowchart LR
-    N["Prompts to Pipe"]
-    A["positive · STRING<br/>negative · STRING"] -->|必填| N
-    B["pipe · PIPE<br/>image · IMAGE<br/>mask · MASK"] -->|可选| N
-    N -->|输出| Z["PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompts to Pipe · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +144,7 @@ flowchart LR
 
 工作流标识 `ColorBlend`　·　菜单 `ArtVenture/Post Processing`
 
-```mermaid
-flowchart LR
-    N["Color Blend"]
-    A["bw_layer · IMAGE<br/>color_layer · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Blend · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,15 +158,7 @@ flowchart LR
 
 工作流标识 `ColorCorrect`　·　菜单 `ArtVenture/Post Processing`
 
-```mermaid
-flowchart LR
-    N["Color Correct"]
-    A["image · IMAGE<br/>temperature · FLOAT<br/>hue · FLOAT<br/>brightness · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Correct · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -257,17 +177,7 @@ flowchart LR
 
 工作流标识 `Fooocus_KSamplerAdvanced`　·　菜单 `ArtVenture/Sampling`
 
-```mermaid
-flowchart LR
-    N["KSampler Adv. Fooocus"]
-    A["model · MODEL<br/>add_noise · COMBO<br/>noise_seed · INT<br/>steps · INT<br/>另有 9 项"] -->|必填| N
-    B["sharpness · FLOAT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler Adv. Fooocus · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

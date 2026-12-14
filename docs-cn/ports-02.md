@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `AV_AwsBedrockClaudeApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["AWS Bedrock Claude API"]
-    A["aws_access_key_id · STRING<br/>aws_secret_access_key · STRING<br/>aws_session_token · STRING<br/>region · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["llm_api · LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AWS Bedrock Claude API · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `AV_AwsBedrockMistralApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["AWS Bedrock Mistral API"]
-    A["aws_access_key_id · STRING<br/>aws_secret_access_key · STRING<br/>aws_session_token · STRING<br/>region · COMBO"] -->|必填| N
-    N -->|输出| Z["llm_api · LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AWS Bedrock Mistral API · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +54,7 @@ flowchart LR
 
 工作流标识 `AV_ClaudeApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["Claude API"]
-    A["claude_api_key · STRING<br/>endpoint · STRING<br/>version · COMBO"] -->|必填| N
-    N -->|输出| Z["llm_api · LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Claude API · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `AV_GeminiApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["Gemini API"]
-    A["gemini_api_key · STRING<br/>endpoint · STRING"] -->|必填| N
-    N -->|输出| Z["llm_api · LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gemini API · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,17 +83,7 @@ flowchart LR
 
 工作流标识 `AV_LLMApiConfig`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["LLM API Config"]
-    A["model · COMBO<br/>max_token · INT<br/>temperature · FLOAT"] -->|必填| N
-    B["custom_model · STRING"] -->|可选| N
-    N -->|输出| Z["llm_config · LLM_CONFIG"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LLM API Config · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,15 +99,7 @@ flowchart LR
 
 工作流标识 `AV_LLMChat`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["LLM Chat"]
-    A["messages · LLM_MESSAGE<br/>api · LLM_API<br/>config · LLM_CONFIG<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["text · STRING<br/>(optional) images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LLM Chat · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,15 +116,7 @@ flowchart LR
 
 工作流标识 `AV_LLMCompletion`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["LLM Completion"]
-    A["prompt · STRING<br/>api · LLM_API<br/>config · LLM_CONFIG<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["text · STRING<br/>(optional) images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LLM Completion · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,17 +133,7 @@ flowchart LR
 
 工作流标识 `AV_LLMMessage`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["LLM Message"]
-    A["role · COMBO<br/>text · STRING"] -->|必填| N
-    B["messages · LLM_MESSAGE<br/>image · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["messages · LLM_MESSAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LLM Message · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,15 +152,7 @@ flowchart LR
 
 工作流标识 `AV_NanoBananaApiConfig`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["NanoBanana API Config"]
-    A["model · COMBO<br/>temperature · FLOAT<br/>modalities · COMBO<br/>aspect_ratio · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["llm_config · LLM_CONFIG"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanoBanana API Config · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +169,7 @@ flowchart LR
 
 工作流标识 `AV_OpenAIApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["OpenAI API"]
-    A["openai_api_key · STRING<br/>endpoint · STRING"] -->|必填| N
-    N -->|输出| Z["LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![OpenAI API · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

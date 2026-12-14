@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `Fooocus_KSampler`　·　菜单 `ArtVenture/Sampling`
 
-```mermaid
-flowchart LR
-    N["KSampler Fooocus"]
-    A["model · MODEL<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["sharpness · FLOAT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler Fooocus · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,15 +44,7 @@ flowchart LR
 
 工作流标识 `DownloadISNetModel`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["Download and Load ISNet Model"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["ISNET_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Download and Load ISNet Model · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `GetSAMEmbedding`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["Get SAM Embedding"]
-    A["sam_model · AV_SAM_MODEL<br/>image · IMAGE"] -->|必填| N
-    B["device_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["SAM_EMBEDDING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get SAM Embedding · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -100,15 +72,7 @@ flowchart LR
 
 工作流标识 `ISNetLoader`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["ISNet Loader"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["ISNET_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ISNet Loader · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -121,17 +85,7 @@ flowchart LR
 
 工作流标识 `ISNetSegment`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["ISNet Segment"]
-    A["images · IMAGE<br/>threshold · FLOAT"] -->|必填| N
-    B["device_mode · COMBO<br/>enabled · BOOLEAN<br/>isnet_model · ISNET_MODEL"] -->|可选| N
-    N -->|输出| Z["segmented · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ISNet Segment · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +103,7 @@ flowchart LR
 
 工作流标识 `SAMEmbeddingToImage`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["SAM Embedding to Image"]
-    A["embedding · SAM_EMBEDDING"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SAM Embedding to Image · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,15 +116,7 @@ flowchart LR
 
 工作流标识 `AV_SAMLoader`　·　菜单 `ArtVenture/Segmentation`
 
-```mermaid
-flowchart LR
-    N["SAM Loader"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["sam_model · AV_SAM_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SAM Loader · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,15 +129,7 @@ flowchart LR
 
 工作流标识 `AspectRatioSelector`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Aspect Ratio"]
-    A["aspect_ratio · COMBO"] -->|必填| N
-    N -->|输出| Z["ratio · STRING<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Aspect Ratio · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +144,7 @@ flowchart LR
 
 工作流标识 `BooleanPrimitive`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Boolean"]
-    A["value · BOOLEAN<br/>reverse · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Boolean · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +159,7 @@ flowchart LR
 
 工作流标识 `CheckpointNameSelector`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Checkpoint Name Selector"]
-    A["ckpt_name · COMBO"] -->|必填| N
-    N -->|输出| Z["ckpt_name · COMBO<br/>ckpt_name_str · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Checkpoint Name Selector · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

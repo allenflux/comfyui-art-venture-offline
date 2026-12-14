@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `BLIPCaption`　·　菜单 `ArtVenture/Captioning`
 
-```mermaid
-flowchart LR
-    N["BLIP Caption"]
-    A["image · IMAGE<br/>min_length · INT<br/>max_length · INT"] -->|必填| N
-    B["device_mode · COMBO<br/>prefix · STRING<br/>suffix · STRING<br/>enabled · BOOLEAN<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["caption · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BLIP Caption · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,15 +41,7 @@ flowchart LR
 
 工作流标识 `BLIPLoader`　·　菜单 `ArtVenture/Captioning`
 
-```mermaid
-flowchart LR
-    N["BLIP Loader"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["BLIP_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BLIP Loader · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,15 +54,7 @@ flowchart LR
 
 工作流标识 `DownloadAndLoadBlip`　·　菜单 `ArtVenture/Captioning`
 
-```mermaid
-flowchart LR
-    N["Download and Load BLIP Model"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["BLIP_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Download and Load BLIP Model · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,17 +67,7 @@ flowchart LR
 
 工作流标识 `LoadImageAsMaskFromUrl`　·　菜单 `ArtVenture/Image`
 
-```mermaid
-flowchart LR
-    N["Load Image (as Mask) From URL"]
-    A["image · STRING<br/>channel · COMBO"] -->|必填| N
-    B["output_mode · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image (as Mask) From URL · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,17 +82,7 @@ flowchart LR
 
 工作流标识 `LoadImageFromUrl`　·　菜单 `ArtVenture/Image`
 
-```mermaid
-flowchart LR
-    N["Load Image From URL"]
-    A["image · STRING"] -->|必填| N
-    B["keep_alpha_channel · BOOLEAN<br/>output_mode · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK<br/>has_image · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image From URL · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +99,7 @@ flowchart LR
 
 工作流标识 `LoadLaMaModel`　·　菜单 `ArtVenture/Inpainting`
 
-```mermaid
-flowchart LR
-    N["LaMa Loader"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["LAMA"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LaMa Loader · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,17 +112,7 @@ flowchart LR
 
 工作流标识 `LaMaInpaint`　·　菜单 `ArtVenture/Inpainting`
 
-```mermaid
-flowchart LR
-    N["LaMa Remove Object"]
-    A["image · IMAGE<br/>mask · MASK"] -->|必填| N
-    B["device_mode · COMBO<br/>lama_model · LAMA"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LaMa Remove Object · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +128,7 @@ flowchart LR
 
 工作流标识 `OverlayInpaintedImage`　·　菜单 `ArtVenture/Inpainting`
 
-```mermaid
-flowchart LR
-    N["Overlay Inpainted Image"]
-    A["inpainted · IMAGE<br/>overlay_image · IMAGE<br/>crop_region · CROP_REGION"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Overlay Inpainted Image · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -215,15 +143,7 @@ flowchart LR
 
 工作流标识 `OverlayInpaintedLatent`　·　菜单 `ArtVenture/Inpainting`
 
-```mermaid
-flowchart LR
-    N["Overlay Inpainted Latent"]
-    A["original · LATENT<br/>inpainted · LATENT<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Overlay Inpainted Latent · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,17 +158,7 @@ flowchart LR
 
 工作流标识 `PrepareImageAndMaskForInpaint`　·　菜单 `ArtVenture/Inpainting`
 
-```mermaid
-flowchart LR
-    N["Prepare Image   Mask for Inpaint"]
-    A["image · IMAGE<br/>mask · MASK<br/>mask_blur · INT<br/>inpaint_masked · BOOLEAN<br/>另有 3 项"] -->|必填| N
-    B["controlnet_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["inpaint_image · IMAGE<br/>inpaint_mask · MASK<br/>overlay_image · IMAGE<br/>crop_region · CROP_REGION<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prepare Image & Mask for Inpaint · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

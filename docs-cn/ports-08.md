@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImageScaleDown`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Scale Down"]
-    A["images · IMAGE<br/>width · INT<br/>height · INT<br/>crop · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scale Down · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `ImageScaleDownBy`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Scale Down By"]
-    A["images · IMAGE<br/>scale_by · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scale Down By · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `ImageScaleDownToSize`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Scale Down To Size"]
-    A["images · IMAGE<br/>size · INT<br/>mode · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scale Down To Size · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,17 +66,7 @@ flowchart LR
 
 工作流标识 `ImageScaleToMegapixels`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Scale To Megapixels"]
-    A["images · IMAGE<br/>megapixels · FLOAT"] -->|必填| N
-    B["upscale_model_opt · UPSCALE_MODEL"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scale To Megapixels · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +81,7 @@ flowchart LR
 
 工作流标识 `SDXLAspectRatioSelector`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["SDXL Aspect Ratio"]
-    A["aspect_ratio · COMBO"] -->|必填| N
-    N -->|输出| Z["ratio · STRING<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Aspect Ratio · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +96,7 @@ flowchart LR
 
 工作流标识 `SeedSelector`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Seed Selector"]
-    A["mode · BOOLEAN<br/>seed · INT<br/>fixed_seed · INT"] -->|必填| N
-    N -->|输出| Z["seed · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Seed Selector · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +111,7 @@ flowchart LR
 
 工作流标识 `StringToInt`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["String to Int"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String to Int · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +124,7 @@ flowchart LR
 
 工作流标识 `StringToNumber`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["String to Number"]
-    A["string · STRING<br/>rounding · COMBO"] -->|必填| N
-    N -->|输出| Z["INT<br/>FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String to Number · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +139,7 @@ flowchart LR
 
 工作流标识 `TextRandomMultiline`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Text Random Multiline"]
-    A["text · STRING<br/>amount · INT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["lines · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Random Multiline · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +154,7 @@ flowchart LR
 
 工作流标识 `TextSwitchCase`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Text Switch Case"]
-    A["switch_cases · STRING<br/>condition · STRING<br/>default_value · STRING<br/>delimiter · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Switch Case · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

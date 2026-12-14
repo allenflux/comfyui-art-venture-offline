@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `AV_OpenRouterApi`　·　菜单 `ArtVenture/LLM`
 
-```mermaid
-flowchart LR
-    N["OpenRouter API"]
-    A["openrouter_api_key · STRING<br/>endpoint · STRING"] -->|必填| N
-    N -->|输出| Z["LLM_API"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![OpenRouter API · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,17 +35,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetPreprocessor`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["Deprecated  ControlNet Preprocessor"]
-    A["image · IMAGE<br/>preprocessor · COMBO<br/>sd_version · COMBO"] -->|必填| N
-    B["resolution · INT<br/>preprocessor_override · STRING"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>CNET_NAME · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![(Deprecated) ControlNet Preprocessor · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,17 +53,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetEfficientLoader`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["ControlNet Loader"]
-    A["control_net_name · COMBO<br/>conditioning · CONDITIONING<br/>image · IMAGE<br/>strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["control_net_override · STRING<br/>timestep_keyframe · TIMESTEP_KEYFRAME<br/>resolution · INT<br/>enabled · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Loader · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,17 +74,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetLoader`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["ControlNet Loader"]
-    A["control_net_name · COMBO"] -->|必填| N
-    B["control_net_override · STRING<br/>timestep_keyframe · TIMESTEP_KEYFRAME"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Loader · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,17 +89,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetEfficientLoaderAdvanced`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["ControlNet Loader Adv."]
-    A["control_net_name · COMBO<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>image · IMAGE<br/>另有 4 项"] -->|必填| N
-    B["control_net_override · STRING<br/>timestep_keyframe · TIMESTEP_KEYFRAME<br/>resolution · INT<br/>enabled · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Loader Adv. · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,17 +114,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetEfficientStackerSimple`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["ControlNet Stacker"]
-    A["control_net_name · COMBO<br/>image · IMAGE<br/>strength · FLOAT<br/>preprocessor · COMBO"] -->|必填| N
-    B["cnet_stack · CONTROL_NET_STACK<br/>control_net_override · STRING<br/>timestep_keyframe · TIMESTEP_KEYFRAME<br/>resolution · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["CNET_STACK · CONTROL_NET_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Stacker · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -193,17 +135,7 @@ flowchart LR
 
 工作流标识 `AV_ControlNetEfficientStacker`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["ControlNet Stacker Adv."]
-    A["control_net_name · COMBO<br/>image · IMAGE<br/>strength · FLOAT<br/>start_percent · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["cnet_stack · CONTROL_NET_STACK<br/>control_net_override · STRING<br/>timestep_keyframe · TIMESTEP_KEYFRAME<br/>resolution · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["CNET_STACK · CONTROL_NET_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Stacker Adv. · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +158,7 @@ flowchart LR
 
 工作流标识 `AV_LoraListLoader`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["Lora List Loader"]
-    A["model · MODEL<br/>clip · CLIP<br/>data · STRING"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora List Loader · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,17 +174,7 @@ flowchart LR
 
 工作流标识 `AV_LoraListStacker`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["Lora List Stacker"]
-    A["data · STRING"] -->|必填| N
-    B["lora_stack · LORA_STACK"] -->|可选| N
-    N -->|输出| Z["LORA_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora List Stacker · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,17 +188,7 @@ flowchart LR
 
 工作流标识 `AV_LoraLoader`　·　菜单 `ArtVenture/Loaders`
 
-```mermaid
-flowchart LR
-    N["Lora Loader"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_name · COMBO<br/>strength_model · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["lora_override · STRING<br/>enabled · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora Loader · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

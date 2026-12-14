@@ -1,4 +1,4 @@
-# comfyui-art-venture · 接线图册
+# Art Venture · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ImageGaussianBlur`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Image Gaussian Blur"]
-    A["images · IMAGE<br/>radius · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Gaussian Blur · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,17 +35,7 @@ flowchart LR
 
 工作流标识 `ImageMuxer`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Image Muxer"]
-    A["image_1 · IMAGE<br/>image_2 · IMAGE<br/>input_selector · INT"] -->|必填| N
-    B["image_3 · IMAGE<br/>image_4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Muxer · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +52,7 @@ flowchart LR
 
 工作流标识 `LoadJsonFromText`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Load JSON From Text"]
-    A["data · STRING"] -->|必填| N
-    N -->|输出| Z["JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load JSON From Text · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,17 +65,7 @@ flowchart LR
 
 工作流标识 `LoadJsonFromUrl`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Load JSON From URL"]
-    A["url · STRING"] -->|必填| N
-    B["print_to_console · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load JSON From URL · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +79,7 @@ flowchart LR
 
 工作流标识 `MergeModels`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Merge Models"]
-    A["model1 · MODEL<br/>model2 · MODEL<br/>ratio · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Merge Models · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +94,7 @@ flowchart LR
 
 工作流标识 `NumberScaler`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Number Scaler"]
-    A["min · FLOAT<br/>max · FLOAT<br/>scale_to_min · FLOAT<br/>scale_to_max · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Number Scaler · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,15 +111,7 @@ flowchart LR
 
 工作流标识 `QRCodeGenerator`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["QR Code Generator"]
-    A["text · STRING<br/>size · INT<br/>qr_version · INT<br/>error_correction · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![QR Code Generator · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +129,7 @@ flowchart LR
 
 工作流标识 `RandomFloat`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Random Float"]
-    A["min · FLOAT<br/>max · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Random Float · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +144,7 @@ flowchart LR
 
 工作流标识 `RandomInt`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Random Int"]
-    A["min · INT<br/>max · INT"] -->|必填| N
-    N -->|输出| Z["INT<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Random Int · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +159,7 @@ flowchart LR
 
 工作流标识 `ImageRepeat`　·　菜单 `ArtVenture/Utils`
 
-```mermaid
-flowchart LR
-    N["Repeat Images"]
-    A["images · IMAGE<br/>amount · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Repeat Images · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
